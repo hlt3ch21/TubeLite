@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "enabled": true,
+  "primary": "https://yt.chocolatemoo53.com",
+  "fallbacks": [],
+  "auto_fallback": true,
+  "check_interval_hours": 6
+}
